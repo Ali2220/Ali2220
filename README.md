@@ -6,7 +6,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ali2220" alt="ali2220" /></a> </p>
 
-- 🔭 I’m currently working on **💻 CodeCollab — a real-time collaborative coding platform that lets devs and students pair-program remotely with AI-driven code reviews, live chat + video, and seamless collaborative editing using the MERN stack, WebRTC, and Gemini AI.**
+<h4>- 🔭 I’m currently working on **💻 CodeCollab — a real-time collaborative coding platform that lets devs and students pair-program remotely with AI-driven code reviews, live chat + video, and seamless collaborative editing using the MERN stack, WebRTC, and Gemini AI.**</h4>
 
 <h4>- 🌱 I’m currently learning **LangChain for building smarter AI workflows and context-aware assistants 🤖 MCP Servers to manage modular and scalable AI integrations RAG (Retrieval-Augmented Generation) with Vector Databases for long-term memory in AI apps DevOps — mastering CI/CD, Docker, and Kubernetes to automate and scale deployments ⚙️**</h4>
 
