@@ -8,15 +8,15 @@
 
 - 🔭 I’m currently working on **💻 CodeCollab — a real-time collaborative coding platform that lets devs and students pair-program remotely with AI-driven code reviews, live chat + video, and seamless collaborative editing using the MERN stack, WebRTC, and Gemini AI.**
 
-- 🌱 I’m currently learning **LangChain for building smarter AI workflows and context-aware assistants 🤖 MCP Servers to manage modular and scalable AI integrations RAG (Retrieval-Augmented Generation) with Vector Databases for long-term memory in AI apps DevOps — mastering CI/CD, Docker, and Kubernetes to automate and scale deployments ⚙️**
+<h4>- 🌱 I’m currently learning **LangChain for building smarter AI workflows and context-aware assistants 🤖 MCP Servers to manage modular and scalable AI integrations RAG (Retrieval-Augmented Generation) with Vector Databases for long-term memory in AI apps DevOps — mastering CI/CD, Docker, and Kubernetes to automate and scale deployments ⚙️**</h4>
 
-- 👯 I’m looking to collaborate on **Open-source or personal projects focused on backend-heavy MERN apps, AI integrations, or anything involving real-time systems like WebSockets, DevOps automation, or collaboration tools.**
+<h4>- 👯 I’m looking to collaborate on **Open-source or personal projects focused on backend-heavy MERN apps, AI integrations, or anything involving real-time systems like WebSockets, DevOps automation, or collaboration tools.**</h4>
 
-- 🤝 I’m looking for help with **Optimizing real-time data sync and scaling collaborative apps — especially improving AI feedback systems and WebRTC performance for smoother multi-user sessions.**
+<h4>- 🤝 I’m looking for help with **Optimizing real-time data sync and scaling collaborative apps — especially improving AI feedback systems and WebRTC performance for smoother multi-user sessions.**</h4>
 
-- 📫 How to reach me **alisarwar0277@gmail.com**
+<h4>- 📫 How to reach me **alisarwar0277@gmail.com**</h4>
 
-- ⚡ Fun fact **I love ⚽ football, and I can debug faster when I’ve got caffeine and lo-fi beats.**
+<h4>- ⚡ Fun fact **I love ⚽ football, and I can debug faster when I’ve got caffeine and lo-fi beats.**</h4>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
