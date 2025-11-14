@@ -1,5 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ali Sarwar</h1>
-<h3 align="center">🚀 Building full-stack magic with the <strong>MERN stack</strong>, spicing it up with <strong>AI</strong>, <strong>WebSockets</strong>, and a bit of <strong>DevOps wizardry</strong>.</h3>
+<h3 align="center">
+  🚀 Crafting scalable full-stack experiences with the <strong>MERN stack</strong>, powered by <strong>AI</strong>, real-time <strong>WebSockets</strong>, and smooth <strong>DevOps</strong> workflows.
+</h3>
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ali2220&label=Profile%20views&color=0e75b6&style=flat" alt="ali2220" /> </p>
